@@ -1,0 +1,61 @@
+row_id,is_anomaly,severity,reason
+0,False,low,Transaction matches typical spending patterns.
+1,False,low,Transaction matches typical spending patterns.
+2,True,high,Unusually high amount for shopping_net category.
+3,False,low,Transaction matches typical spending patterns.
+4,True,high,Unusually high amount for shopping_net category.
+5,False,low,Transaction matches typical spending patterns.
+6,False,low,Transaction matches typical spending patterns.
+7,False,low,Transaction matches typical spending patterns.
+8,False,low,Transaction matches typical spending patterns.
+9,True,high,Unusually high amount for shopping_net category.
+10,False,low,Transaction matches typical spending patterns.
+11,False,low,Transaction matches typical spending patterns.
+12,False,low,Transaction matches typical spending patterns.
+13,False,low,Transaction matches typical spending patterns.
+14,False,low,Transaction matches typical spending patterns.
+15,False,low,Transaction matches typical spending patterns.
+16,False,low,Transaction matches typical spending patterns.
+17,False,low,Transaction matches typical spending patterns.
+18,False,low,Transaction matches typical spending patterns.
+19,True,high,Unusually high amount for shopping_net category.
+20,False,low,Transaction matches typical spending patterns.
+21,False,low,Transaction matches typical spending patterns.
+22,True,high,Unusually high amount for shopping_net category.
+23,False,low,Transaction matches typical spending patterns.
+24,True,high,Unusually high amount for misc_pos category.
+25,False,low,Transaction matches typical spending patterns.
+26,False,low,Transaction matches typical spending patterns.
+27,False,low,Transaction matches typical spending patterns.
+28,False,low,Transaction matches typical spending patterns.
+29,True,high,Unusually high amount for shopping_pos category.
+30,False,low,Transaction matches typical spending patterns.
+31,False,low,Transaction matches typical spending patterns.
+32,False,low,Transaction matches typical spending patterns.
+33,False,low,Transaction matches typical spending patterns.
+34,True,high,Unusually high amount for shopping_pos category.
+35,False,low,Transaction matches typical spending patterns.
+36,False,low,Transaction matches typical spending patterns.
+37,False,low,Transaction matches typical spending patterns.
+38,True,high,Unusually high amount for misc_pos category.
+39,False,low,Transaction matches typical spending patterns.
+40,False,low,Transaction matches typical spending patterns.
+41,True,high,Unusually high amount for shopping_net category.
+42,False,low,Transaction matches typical spending patterns.
+43,True,high,Unusually high amount for misc_net category.
+44,False,low,Transaction matches typical spending patterns.
+45,False,low,Transaction matches typical spending patterns.
+46,False,low,Transaction matches typical spending patterns.
+47,False,low,Transaction matches typical spending patterns.
+48,False,low,Transaction matches typical spending patterns.
+49,False,low,Transaction matches typical spending patterns.
+50,False,low,Transaction matches typical spending patterns.
+51,False,low,Transaction matches typical spending patterns.
+52,False,low,Transaction matches typical spending patterns.
+53,False,low,Transaction matches typical spending patterns.
+54,False,low,Transaction matches typical spending patterns.
+55,False,low,Transaction matches typical spending patterns.
+56,False,low,Transaction matches typical spending patterns.
+57,False,low,Transaction matches typical spending patterns.
+58,False,low,Transaction matches typical spending patterns.
+59,False,low,Transaction matches typical spending patterns.

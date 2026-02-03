@@ -1,0 +1,33 @@
+{
+  "generated_at_utc": "2026-02-03T03:47:41.201435Z",
+  "status": "partial_success",
+  "steps": {
+    "step01_generate_synthetic": {
+      "status": "ok",
+      "env": "dev",
+      "rows": 100,
+      "batches_used": 5
+    },
+    "step02_inject_anomalies": {
+      "status": "fallback_used"
+    },
+    "step03_detect_anomalies": {
+      "status": "ok"
+    }
+  },
+  "llm_validation": {
+    "provider": "google-gemini",
+    "model": "gemini-3-flash-preview",
+    "enabled": true,
+    "max_rows_reviewed": 60,
+    "notes": "LLM execution validated via step completion + output artifacts"
+  },
+  "metrics": {
+    "synthetic_rows": 100,
+    "anomaly_rows": 100,
+    "detection_rows": 60
+  },
+  "errors": [
+    "Step02 JSON parse failed: the JSON object must be str, bytes or bytearray, not list"
+  ]
+}

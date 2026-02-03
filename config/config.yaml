@@ -1,0 +1,63 @@
+# Column mapping (update these to match your CSV)
+columns:
+  cc_num: cc_num
+  amount: amt
+  country: country
+  merchant: merchant
+  timestamp: trans_time
+
+# Synthetic generation
+synthetic:
+  output_rows: 10000
+
+# Anomaly injection
+anomaly:
+  target_anomaly_ratio: 0.8   # 80% anomaly transactions
+  risk_countries: ["RU", "NG", "US"]
+  risk_merchants: ["GiftCardHub", "CryptoX", "UnknownShop"]
+  high_amount_threshold: 3000
+
+# LLM settings
+llm:
+  enabled: true
+  max_rows_to_review: 60
+
+env: dev   # dev | test | prod
+
+synthetic:
+  dev:
+    output_rows: 100
+    batch_size: 20
+    max_attempts: 10
+
+  test:
+    output_rows: 500
+    batch_size: 30
+    max_attempts: 30
+
+  prod:
+    output_rows: 5000
+    batch_size: 50
+    max_attempts: 200
+# LLM settings
+llm:
+  enabled: true
+  max_rows_to_review: 60
+
+env: dev   # dev | test | prod
+
+synthetic:
+  dev:
+    output_rows: 100
+    batch_size: 20
+    max_attempts: 10
+
+  test:
+    output_rows: 500
+    batch_size: 30
+    max_attempts: 30
+
+  prod:
+    output_rows: 5000
+    batch_size: 50
+    max_attempts: 200
